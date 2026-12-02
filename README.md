@@ -1,5 +1,4 @@
-<div align="center">
-    <img alt="OOOK" src="https://olivos.onekey.ren/img/logo.png"/>
+## 本项目已停止开发，部分内容可能已经过时，仅作为参考。请移步官方检查最新相关部署仓库，推荐使用Docker部署。
 
 # OlivOS-OneKey
 
